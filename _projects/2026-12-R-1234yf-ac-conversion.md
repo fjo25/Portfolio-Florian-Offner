@@ -7,11 +7,8 @@ technologies:
   - Vapor compression cycles
   - Property tables
 featured: true
-image: /assets/images/spaceship-design.jpg
-imagealt: Illustration of a boxy, faceted spacecraft with glowing blue thrusters and portholes, drifting past two moons
+image:
+imagealt: 
 ---
-
-[Download the full solution (PDF)]({{ '/assets/r1234yf-solution.pdf' | relative_url }})
-
-<iframe src="{{ '/assets/assets/R-1234yf solution pdf.pdf' | relative_url }}" width="100%" height="800" style="border:1px solid #ccc;">
+<iframe src="{{ '/assets/R-1234yf solution pdf.pdf' | relative_url }}" width="100%" height="800" style="border:1px solid #ccc;">
 </iframe>
