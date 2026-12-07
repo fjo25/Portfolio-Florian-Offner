@@ -5,6 +5,4 @@ title: Home
 
 ## About me
 
-[A sentence or two about what you study and what you like working on.] [One more
-sentence about what you are looking for: an internship, a research group, a team
-to build things with.]
+I am studying ECE and MechE, and i enjoy solving complex problems. This semester i have particularly enjoyed learning about Digital Logic as well as solving complex dynamics problems. I am looking for an internship or research that will help me to keep exploring these areas.
